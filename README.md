@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Stalin Gangarapu</h1>
 
 <p align="center">
-  <img alt="Full-Stack Developer. React, Node.js and PostgreSQL." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=27&amp;pause=1300&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=64&amp;lines=Full-Stack+Developer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL">
+  <img alt="Full-Stack Developer. React, Node.js and PostgreSQL." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=27&amp;pause=1300&amp;color=F85149&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=64&amp;lines=Full-Stack+Developer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL">
 </p>
 
 <p align="center">
-  <a href="https://github.com/stalingangarapu?tab=repositories"><img alt="REPOSITORIES" src="https://img.shields.io/badge/REPOSITORIES-1F6FEB?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/stalingangarapu?tab=repositories"><img alt="REPOSITORIES" src="https://img.shields.io/badge/REPOSITORIES-B52A37?style=for-the-badge&logo=github"></a>
   <a href="https://stalin-portfolio-ruddy.vercel.app"><img alt="PORTFOLIO" src="https://img.shields.io/badge/PORTFOLIO-6E40C9?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/stalin-gangarapu-4368112a3"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/stalin-gangarapu-4368112a3"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-A42B36?style=for-the-badge"></a>
   <a href="https://stalin-portfolio-ruddy.vercel.app/resume/Stalin_Gangarapu_Resume.pdf"><img alt="RÉSUMÉ" src="https://img.shields.io/badge/R%C3%89SUM%C3%89-1E734D?style=for-the-badge"></a>
   <a href="https://stalin-portfolio-ruddy.vercel.app/#contact"><img alt="CONTACT" src="https://img.shields.io/badge/CONTACT-B83A33?style=for-the-badge"></a>
 </p>
