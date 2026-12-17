@@ -20,7 +20,7 @@ I'm a Junior Developer Intern at **Amblv Technologies** in Hyderabad. I build we
 
 - **Food delivery.** I built the ordering flow for [Sancharoo Eats](https://stalin-portfolio-ruddy.vercel.app/projects/sancharoo-eats), including menu filters, cart updates, and order tracking.
 - **Ride booking.** I built the driver interface and backend for [Sancharoo Captain](https://stalin-portfolio-ruddy.vercel.app/projects/sancharoo-captain). For [Sancharoo Rider](https://stalin-portfolio-ruddy.vercel.app/projects/sancharoo), I designed the passenger flow in Figma and built the React screens for pickup selection and live tracking.
-- **E-commerce.** I built [Vastraa](https://github.com/stalingangarapu/vastraa-ecommerce), a handloom storefront with regional collections, product filters, and a persistent cart.
+- **E-commerce.** I built [Vastraa](https://stalin-portfolio-ruddy.vercel.app/projects/vastraa), a handloom storefront with regional collections, product filters, and a persistent cart.
 
 ## Stack
 
@@ -54,7 +54,7 @@ I'm a Junior Developer Intern at **Amblv Technologies** in Hyderabad. I build we
 <a href="https://stalin-portfolio-ruddy.vercel.app/projects/vastraa"><img src="https://stalin-portfolio-ruddy.vercel.app/vastraa-3.webp" width="49%" alt="Vastraa storefront case study"></a>
 <a href="https://stalin-portfolio-ruddy.vercel.app/projects/hospital"><img src="https://stalin-portfolio-ruddy.vercel.app/hospital-1.webp" width="49%" alt="Hospital Services Portal case study"></a>
 
-[Explore the case studies](https://stalin-portfolio-ruddy.vercel.app/#projects) · [View the portfolio source](https://github.com/stalingangarapu/STALIN_PORTFOIO)
+[Explore the case studies](https://stalin-portfolio-ruddy.vercel.app/#projects)
 
 ## Activity
 
